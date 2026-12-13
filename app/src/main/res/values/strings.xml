@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">LEX — Путь юриста</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_world">Мир</string>
+    <string name="nav_study">Обучение</string>
+    <string name="nav_career">Карьера</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_theme_toggle">Переключить светлую и тёмную тему</string>
+    <string name="cd_app_emblem">Эмблема LEX — Путь юриста</string>
+    <string name="cd_university_banner">Главный корпус юридического факультета</string>
+    <string name="cd_library_banner">Юридическая библиотека</string>
+    <string name="cd_clinic_banner">Юридическая клиника</string>
+    <string name="cd_career_banner">Горизонт юридической карьеры</string>
+    <string name="save_export_success">Сохранение скопировано в буфер обмена</string>
+    <string name="save_import_error">Не удалось импортировать: проверьте целостность JSON-сохранения</string>
+    <string name="save_import_success">Прогресс успешно восстановлен</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "LEX — Путь юриста",
+  "description": "Образовательная карьерная RPG и симулятор юридической деятельности на основе российского права и системы юридического образования.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
